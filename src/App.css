@@ -1,38 +1,398 @@
-.App {
-  text-align: center;
+.app{
+
+ height:100vh;
+ display:flex;
+
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+.dark{
+
+ --bg:#020617;
+ --side:#0f172a;
+ --card:#1e293b;
+ --text:white;
+
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+
+.light{
+
+ --bg:#f8fafc;
+ --side:#ffffff;
+ --card:#e2e8f0;
+ --text:#111827;
+
+}
+*{
+ box-sizing:border-box;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+
+body{
+
+margin:0;
+font-family:Inter,Arial;
+
 }
 
-.App-link {
-  color: #61dafb;
+
+.app{
+
+ height:100vh;
+ display:flex;
+
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+/* Sidebar */
+.themeBtn{
+
+padding:10px 16px;
+
+border:none;
+
+border-radius:20px;
+
+cursor:pointer;
+
+background:#334155;
+
+color:white;
+
+}
+
+.sidebar{
+
+ width:260px;
+ background:var(--side);
+color:var(--text);
+ color:white;
+ padding:20px;
+
+}
+
+
+.sidebar h2{
+
+ margin-bottom:30px;
+
+}
+
+
+.sidebar button{
+
+ width:100%;
+ padding:12px;
+
+ border:none;
+ border-radius:10px;
+
+ background:#2563eb;
+ color:white;
+
+ font-size:15px;
+
+ cursor:pointer;
+
+}
+
+
+.history{
+
+ margin-top:30px;
+
+}
+
+
+.history p{
+
+ color:#94a3b8;
+
+}
+
+
+.history span{
+
+ display:block;
+
+ padding:12px;
+
+ margin-top:8px;
+
+ background:#1e293b;
+
+ border-radius:8px;
+
+}
+
+
+
+/* Chat */
+
+
+.chat{
+
+ flex:1;
+
+ display:flex;
+
+ flex-direction:column;
+
+ background:var(--bg);
+
+}
+
+
+
+.topbar{
+
+ height:70px;
+
+ padding:15px 30px;
+
+ color:white;
+
+ display:flex;
+
+ justify-content:space-between;
+
+ align-items:center;
+
+ border-bottom:1px solid #334155;
+
+}
+
+
+.topbar h3{
+
+ margin:0;
+
+}
+
+
+.topbar small{
+
+ color:#94a3b8;
+
+}
+
+
+
+.status{
+
+ color:#22c55e;
+
+}
+
+
+
+
+.messages{
+
+ flex:1;
+
+ padding:30px;
+
+ overflow-y:auto;
+
+}
+
+
+
+
+.message{
+
+ display:flex;
+
+ gap:12px;
+
+ margin-bottom:20px;
+
+ max-width:70%;
+
+}
+
+
+
+.user{
+
+ margin-left:auto;
+
+ flex-direction:row-reverse;
+
+}
+
+
+
+.avatar{
+
+ font-size:25px;
+
+}
+
+
+
+.text{
+
+ background:var(--card);
+color:var(--text);
+
+ padding:14px 18px;
+
+ border-radius:15px;
+
+}
+
+
+
+.user .text{
+
+ background:#2563eb;
+
+}
+
+
+
+
+
+/* Input */
+
+
+.inputBox{
+
+
+ display:flex;
+
+ padding:20px;
+
+ gap:15px;
+
+}
+
+
+
+.inputBox input{
+
+
+ flex:1;
+
+ background:#1e293b;
+
+ border:none;
+
+ outline:none;
+
+ padding:15px;
+
+ border-radius:30px;
+
+ color:white;
+
+ font-size:16px;
+
+
+}
+
+
+
+.inputBox button{
+
+ width:55px;
+
+ border-radius:50%;
+
+ border:none;
+
+ background:#10b981;
+
+ color:white;
+
+ font-size:20px;
+
+ cursor:pointer;
+
+}
+.chatItem{
+
+padding:12px;
+
+margin-top:10px;
+
+background:#1e293b;
+
+border-radius:8px;
+
+cursor:pointer;
+
+}
+
+
+.chatItem:hover{
+
+background:#334155;
+
+}
+
+
+.active{
+
+background:#2563eb;
+
+}
+
+
+
+.typing{
+
+color:#94a3b8;
+
+margin:15px;
+
+font-style:italic;
+
+}
+
+
+
+.typing span{
+
+animation:blink 1s infinite;
+
+}
+
+
+@keyframes blink{
+
+0%{
+opacity:0;
+}
+
+50%{
+opacity:1;
+}
+
+100%{
+opacity:0;
+}
+
+}
+
+
+
+pre{
+
+border-radius:10px;
+
+padding:15px;
+
+overflow:auto;
+
+}
+
+
+code{
+
+font-family:"Fira Code",monospace;
+
 }
